@@ -1,5 +1,7 @@
 # egy-names (PHP)
 
+[![Sponsor](https://img.shields.io/badge/Sponsor-%E2%9D%A4-ea4aaa?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/AbdullahAfifyKhalil?frequency=one-time)
+
 Egyptian names engine for PHP 8.1+. Same book as the other SDKs — 44,626 lemmas, offline.
 
 A legal Egyptian name is a patronymic chain, not a first name and a last name. This package generates, translates, splits, and corrects those chains. Product page: [afify.co/egy-names](https://afify.co/egy-names). Story: [The Secret Code of Egyptian Names](https://medium.com/@abdullah.afify/the-secret-code-of-egyptian-names-how-we-engineered-a-14-dimensional-nlp-engine-5205db7f04f4).
@@ -44,6 +46,15 @@ CamelCase aliases (`tashkeelEg`, `detectGender`, `isValid`, …) do the same wor
 `$en->batch()` (or `$en->batch`) maps `translate`, `annotate`, `correct`, `split`, `detectGender`, `detectReligion`, and `tashkeel` over arrays.
 
 `generate(seed: n)` uses PHP `Randomizer` / `Mt19937`. Seeds are not aligned with Python.
+
+## Support
+
+`egy-names-php` is 100% free, MIT-licensed, and offline-first — built by **[Afify Enterprises](https://afify.co)**.
+
+If `egy-names-php` has been useful to you and you would like to say thank you, optional **[one-time](https://github.com/sponsors/AbdullahAfifyKhalil?frequency=one-time)** or **[monthly](https://github.com/sponsors/AbdullahAfifyKhalil)** sponsorship is open on GitHub Sponsors — completely voluntary, with no perks, obligations, or promises attached.
+
+[![One-Time Support](https://img.shields.io/badge/One--Time%20Support-%E2%9D%A4%20No%20Subscription-ea4aaa?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/AbdullahAfifyKhalil?frequency=one-time)
+[![Monthly Sponsor](https://img.shields.io/badge/Monthly%20Sponsor-GitHub%20Sponsors-db2777?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/AbdullahAfifyKhalil)
 
 ## License
 
